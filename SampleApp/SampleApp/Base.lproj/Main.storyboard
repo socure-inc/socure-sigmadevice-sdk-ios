@@ -53,50 +53,26 @@
                                 <fontDescription key="fontDescription" type="system" pointSize="22"/>
                                 <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
                             </textView>
-                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Jzt-RY-tcS">
-                                <rect key="frame" x="20" y="214" width="374" height="57"/>
-                                <color key="backgroundColor" systemColor="systemGreenColor"/>
-                                <constraints>
-                                    <constraint firstAttribute="height" constant="57" id="N4I-fY-Sih"/>
-                                </constraints>
-                                <fontDescription key="fontDescription" type="boldSystem" pointSize="18"/>
-                                <state key="normal" title="Get Device Risk Assessment Second"/>
-                                <userDefinedRuntimeAttributes>
-                                    <userDefinedRuntimeAttribute type="color" keyPath="disabledColor">
-                                        <color key="value" systemColor="systemRedColor"/>
-                                    </userDefinedRuntimeAttribute>
-                                    <userDefinedRuntimeAttribute type="color" keyPath="highlightedColor">
-                                        <color key="value" systemColor="systemGreenColor"/>
-                                    </userDefinedRuntimeAttribute>
-                                </userDefinedRuntimeAttributes>
-                                <connections>
-                                    <action selector="getDeviceAssessmentWithSender:" destination="BYZ-38-t0r" eventType="touchUpInside" id="QZJ-tP-Tox"/>
-                                </connections>
-                            </button>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                         <constraints>
-                            <constraint firstItem="pch-nb-7D2" firstAttribute="leading" secondItem="Jzt-RY-tcS" secondAttribute="leading" id="1Bj-rO-gzD"/>
-                            <constraint firstItem="Jzt-RY-tcS" firstAttribute="top" secondItem="pch-nb-7D2" secondAttribute="bottom" constant="26" id="B7b-7F-cMs"/>
-                            <constraint firstItem="pch-nb-7D2" firstAttribute="trailing" secondItem="Jzt-RY-tcS" secondAttribute="trailing" id="CUn-fj-Kv2"/>
                             <constraint firstItem="WLc-TB-KcP" firstAttribute="top" secondItem="VMS-7g-17p" secondAttribute="bottom" constant="25" id="F0J-Mp-wi7"/>
                             <constraint firstItem="WLc-TB-KcP" firstAttribute="bottom" secondItem="6Tk-OE-BBY" secondAttribute="bottom" id="F3F-Gy-k8k"/>
-                            <constraint firstItem="Jzt-RY-tcS" firstAttribute="trailing" secondItem="VMS-7g-17p" secondAttribute="trailing" id="HZw-cV-bTi"/>
                             <constraint firstItem="VMS-7g-17p" firstAttribute="leading" secondItem="WLc-TB-KcP" secondAttribute="leading" id="Q1Q-TK-gbO"/>
                             <constraint firstItem="WkQ-kO-rpw" firstAttribute="trailing" secondItem="pch-nb-7D2" secondAttribute="trailing" id="Q7C-1O-9sg"/>
                             <constraint firstItem="WkQ-kO-rpw" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leadingMargin" id="StG-ha-Maf"/>
                             <constraint firstItem="VMS-7g-17p" firstAttribute="trailing" secondItem="WLc-TB-KcP" secondAttribute="trailing" id="Tgq-3Q-GLU"/>
-                            <constraint firstItem="VMS-7g-17p" firstAttribute="top" secondItem="Jzt-RY-tcS" secondAttribute="bottom" constant="18" id="Wnt-eJ-htQ"/>
+                            <constraint firstItem="VMS-7g-17p" firstAttribute="top" secondItem="pch-nb-7D2" secondAttribute="bottom" constant="18" id="Wnt-eJ-htQ"/>
                             <constraint firstItem="pch-nb-7D2" firstAttribute="top" secondItem="WkQ-kO-rpw" secondAttribute="bottom" constant="21" id="Xgy-Va-EBC"/>
-                            <constraint firstItem="Jzt-RY-tcS" firstAttribute="leading" secondItem="VMS-7g-17p" secondAttribute="leading" id="klI-P0-tW3"/>
                             <constraint firstItem="WkQ-kO-rpw" firstAttribute="leading" secondItem="pch-nb-7D2" secondAttribute="leading" id="qcc-fE-3Av"/>
+                            <constraint firstItem="WLc-TB-KcP" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leadingMargin" id="aLm-Xr-9Tv"/>
+                            <constraint firstItem="WLc-TB-KcP" firstAttribute="trailing" secondItem="8bC-Xf-vdC" secondAttribute="trailingMargin" id="bKn-Ys-8Uw"/>
                             <constraint firstItem="WkQ-kO-rpw" firstAttribute="trailing" secondItem="8bC-Xf-vdC" secondAttribute="trailingMargin" id="rVH-Rl-Oul"/>
                             <constraint firstItem="WkQ-kO-rpw" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="24" id="xvB-5Z-Jqj"/>
                         </constraints>
                     </view>
                     <connections>
-                        <outlet property="deviceAssessmentButton" destination="Jzt-RY-tcS" id="y37-19-36B"/>
                         <outlet property="resultsTextView" destination="WLc-TB-KcP" id="gPA-1b-YxQ"/>
                         <outlet property="titleLabel" destination="WkQ-kO-rpw" id="agT-AM-7Na"/>
                         <outlet property="uploadButton" destination="pch-nb-7D2" id="nJb-JV-e8o"/>
