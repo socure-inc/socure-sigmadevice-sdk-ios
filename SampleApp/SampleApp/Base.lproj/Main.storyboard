@@ -66,6 +66,8 @@
                             <constraint firstItem="VMS-7g-17p" firstAttribute="top" secondItem="pch-nb-7D2" secondAttribute="bottom" constant="18" id="Wnt-eJ-htQ"/>
                             <constraint firstItem="pch-nb-7D2" firstAttribute="top" secondItem="WkQ-kO-rpw" secondAttribute="bottom" constant="21" id="Xgy-Va-EBC"/>
                             <constraint firstItem="WkQ-kO-rpw" firstAttribute="leading" secondItem="pch-nb-7D2" secondAttribute="leading" id="qcc-fE-3Av"/>
+                            <constraint firstItem="WLc-TB-KcP" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leadingMargin" id="aLm-Xr-9Tv"/>
+                            <constraint firstItem="WLc-TB-KcP" firstAttribute="trailing" secondItem="8bC-Xf-vdC" secondAttribute="trailingMargin" id="bKn-Ys-8Uw"/>
                             <constraint firstItem="WkQ-kO-rpw" firstAttribute="trailing" secondItem="8bC-Xf-vdC" secondAttribute="trailingMargin" id="rVH-Rl-Oul"/>
                             <constraint firstItem="WkQ-kO-rpw" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="24" id="xvB-5Z-Jqj"/>
                         </constraints>
