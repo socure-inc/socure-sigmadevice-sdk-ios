@@ -8,8 +8,6 @@
 
 /* Begin PBXBuildFile section */
 		36A292002D36BC0C00018418 /* DeviceRisk in Frameworks */ = {isa = PBXBuildFile; productRef = 36A291FF2D36BC0C00018418 /* DeviceRisk */; };
-		36A292032D36BC2200018418 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 36A292022D36BC2200018418 /* Alamofire */; };
-		373AAF762563098B00FE0560 /* Webcalls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 373AAF752563098B00FE0560 /* Webcalls.swift */; };
 		373AAF8225632AE000FE0560 /* UIButton+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 373AAF8125632AE000FE0560 /* UIButton+Extensions.swift */; };
 		374F1DB92523A2820074448F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 374F1DB82523A2820074448F /* AppDelegate.swift */; };
 		374F1DBD2523A2820074448F /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 374F1DBC2523A2820074448F /* ViewController.swift */; };
@@ -20,7 +18,6 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		373AAF752563098B00FE0560 /* Webcalls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Webcalls.swift; sourceTree = "<group>"; };
 		373AAF8125632AE000FE0560 /* UIButton+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIButton+Extensions.swift"; sourceTree = "<group>"; };
 		374F1DB52523A2820074448F /* SampleApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SampleApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		374F1DB82523A2820074448F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
@@ -39,7 +36,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				36A292002D36BC0C00018418 /* DeviceRisk in Frameworks */,
-				36A292032D36BC2200018418 /* Alamofire in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -74,7 +70,6 @@
 				374F1EEB2524E8A80074448F /* SampleApp.entitlements */,
 				373AAF8125632AE000FE0560 /* UIButton+Extensions.swift */,
 				374F1DBC2523A2820074448F /* ViewController.swift */,
-				373AAF752563098B00FE0560 /* Webcalls.swift */,
 			);
 			path = SampleApp;
 			sourceTree = "<group>";
@@ -126,7 +121,6 @@
 			mainGroup = 374F1DAC2523A2820074448F;
 			packageReferences = (
 				36A291FE2D36BC0C00018418 /* XCRemoteSwiftPackageReference "socure-sigmadevice-sdk-ios" */,
-				36A292012D36BC2200018418 /* XCRemoteSwiftPackageReference "alamofire" */,
 			);
 			productRefGroup = 374F1DB62523A2820074448F /* Products */;
 			projectDirPath = "";
@@ -158,7 +152,6 @@
 				8611373130A663A500851C0E /* SceneDelegate.swift in Sources */,
 				374F1DBD2523A2820074448F /* ViewController.swift in Sources */,
 				373AAF8225632AE000FE0560 /* UIButton+Extensions.swift in Sources */,
-				373AAF762563098B00FE0560 /* Webcalls.swift in Sources */,
 				374F1DB92523A2820074448F /* AppDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -379,14 +372,6 @@
 				minimumVersion = 4.8.0;
 			};
 		};
-		36A292012D36BC2200018418 /* XCRemoteSwiftPackageReference "alamofire" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/alamofire/alamofire";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 5.10.2;
-			};
-		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -394,11 +379,6 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 36A291FE2D36BC0C00018418 /* XCRemoteSwiftPackageReference "socure-sigmadevice-sdk-ios" */;
 			productName = DeviceRisk;
-		};
-		36A292022D36BC2200018418 /* Alamofire */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 36A292012D36BC2200018418 /* XCRemoteSwiftPackageReference "alamofire" */;
-			productName = Alamofire;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
