@@ -33,4 +33,4 @@ pod 'SocureDeviceRisk'
 
 ## Configuration and usage
 
-For instructions on how to configure the SDK, see the [iOS SDK documentation](https://help.socure.com/riskos/docs/digital-intelligence-ios-sdk) for RiskOS.
+For instructions on how to configure the SDK, see the [iOS SDK documentation](https://help.socure.com/riskos/developers/digital-intelligence-ios-sdk) for RiskOS.
